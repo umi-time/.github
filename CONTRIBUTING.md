@@ -10,12 +10,12 @@ Each repository also includes its own repo‑specific `CONTRIBUTING.md` with tec
 
 ## Repositories
 
-The Umi‑Time project is split into three public repositories:
+The Umi‑Time project is split into multiple public repositories:
 
 - **spec** — The Umi‑Time Standard (CC‑BY‑4.0 license)  
-- **umi-time-js** — The official TypeScript reference implementation (MIT license)  
 - **www** — The documentation website and demos (MIT license)
-
+- **umi-time-js** — The official TypeScript reference implementation (MIT license)  
+- **umi-widgets** - The official collection of framework-independent Web Components for **Umi‑Time**
 Please consult the `CONTRIBUTING.md` inside each repository for instructions specific to that codebase.
 
 ---
@@ -39,12 +39,8 @@ All technical implementation questions should be opened as issues in the relevan
 ### 1. Open an Issue
 Issues are the preferred way to report bugs, request features, or propose changes.
 
-When opening an issue, please include:
-- Clear description of the problem or proposal  
-- Reproduction steps (if applicable)  
-- Expected vs actual behavior  
-- Environment details (browser, OS, Node version)  
-- Any relevant Umi‑Time input values  
+When opening an issue, provide as much relevant information as possible.
+Bug reports should include reproduction steps, expected behavior, actual behavior, and environment details.
 
 ### 2. Submit a Pull Request
 Pull requests should be:
@@ -55,6 +51,20 @@ Pull requests should be:
 - Consistent with the style and architecture of the target repo
 
 All PRs require review before merging.
+
+---
+
+## Good First Contributions
+
+Contributions are welcome in many forms, including:
+
+- Documentation improvements
+- Clarifications to the specification
+- Additional examples and demos
+- Test coverage improvements
+- Accessibility improvements
+- New language implementations
+- Ecosystem tools and integrations
 
 ---
 
@@ -84,4 +94,4 @@ By contributing, you agree that your contributions will be licensed under the li
 ## Thank You
 
 Whether you’re fixing a typo, improving documentation, or contributing solar‑geometry code, your help is appreciated.  
-Umi‑Time is a community effort, and your contributions make it better.
+Umi‑Time is an open project, and contributions of all sizes are welcome.

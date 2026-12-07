@@ -13,19 +13,24 @@ The project is fully open‑source and welcomes contributions across all reposit
 
 ## Repositories
 
-### **spec**
+### [spec](https://github.com/umi-time/spec)
 The formal Umi‑Time Standard, published under **CC‑BY‑4.0**.  
 This is the only repository with **GitHub Discussions** enabled.
 
-### **www**
+### [www](https://github.com/umi-time/www)
 The documentation website and interactive demos, built with **Astro** and licensed under **MIT**.
 
-### **umi-time-js**
+### [umi-time-js](https://github.com/umi-time/umi-time-js)
 The official TypeScript reference implementation, licensed under **MIT**.  
 Provides solar geometry, formatting, parsing, and core Umi‑Time calculations.
+Published to npm as **umi-time**, and to JSR as **@umi-time/umi-time**
 
-### **umi-time-XXX**
-More official reference implementations for other languages will be added soon.
+### Future Implementations
+More official reference implementations for other languages will be added as the ecosystem grows.
+
+### [umi-widgets](https://github.com/umi-time/umi-widgets)
+The official collection of framework-independent Web Components for **Umi‑Time**
+Published to npm and JSR as **@umi-time/widgets**
 
 ---
 

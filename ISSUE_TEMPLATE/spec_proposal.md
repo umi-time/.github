@@ -13,7 +13,7 @@ Provide a concise description of the proposed change to the Umi‑Time specifica
 Explain why this change is needed.  
 Describe the problem it solves or the improvement it offers.
 
-## Proposal Details
+## Proposed Specification Changes
 Describe the proposed change in detail:
 
 - Definitions  
@@ -40,8 +40,9 @@ Discuss whether this change:
 ## Alternatives
 List any alternative approaches or rejected ideas.
 
-## Implementation Notes (Optional)
-If you have thoughts on how this could be implemented in the JS library or demos, include them here.
+## Implementation Considerations (Optional)
+Describe any potential impact on existing implementations,
+conformance tests, documentation, or tooling.
 
 ## Additional Context
 Add links, diagrams, or related discussions.

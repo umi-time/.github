@@ -17,34 +17,9 @@ This helps maintainers understand the underlying need before evaluating solution
 
 ---
 
-## Summary
-Provide a clear description of the feature you are proposing.
-
-## Motivation
-Explain why this feature is useful or necessary.  
-Describe the problem it solves or the improvement it offers.
-
 ## Proposed Solution
-Describe how the feature should work.  
+Describe how the feature should work, if you have a solution in mind.
 Include API ideas, UI behavior, or examples if relevant.
-
-```ts
-// Example API sketch
-const t = UmiTime.now().shift({ hours: 1 });
-```
-
-## Alternatives Considered
-List any alternative approaches you considered.
-
-## Impact
-Describe which parts of Umi‑Time this affects:
-
-- Core library  
-- Solar geometry  
-- Formatting/parsing  
-- Website  
-- Demos  
-- Documentation  
 
 ## Additional Notes
 Add any extra context or related discussions.

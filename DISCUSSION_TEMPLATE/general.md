@@ -6,40 +6,17 @@ about: "Start a conversation, ask a question, propose an idea, or explore a desi
 # Discussion
 
 ## Summary
-Provide a clear, concise summary of what you want to discuss.
 
-## Category
-Select the type of discussion:
-
-- [ ] Question  
-- [ ] Idea  
-- [ ] Design exploration  
-- [ ] Clarification  
-- [ ] RFC-style proposal  
-- [ ] Other (explain below)
+What would you like to discuss?
 
 ## Details
-Explain your thoughts, questions, or ideas in detail.  
-Include any relevant context, examples, or reasoning.
+
+Share your question, idea, design concept, concern, or proposal.
 
 ## Motivation
 Describe why this discussion matters.  
 What problem, need, or opportunity does it relate to?
 
-## Related Areas
-Check all that apply:
+## References (Optional)
 
-- [ ] Core library  
-- [ ] Solar geometry  
-- [ ] Formatting/parsing  
-- [ ] Specification  
-- [ ] Website  
-- [ ] Demos  
-- [ ] Documentation  
-
-## Prior Art / References (Optional)
-List any related standards, libraries, articles, or examples.
-
-## Additional Notes
-Add anything else that might help participants engage with the discussion.
-
+Links, prior art, screenshots, examples, or related resources.

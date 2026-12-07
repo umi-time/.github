@@ -6,10 +6,10 @@ labels: ["bug"]
 
 # Bug Report
 
-## Description
-Provide a clear, concise description of the bug.
+## Description (Required)
+Provide a clear, concise summary of the bug.
 
-## Steps to Reproduce
+## Steps to Reproduce (Required)
 List the exact steps needed to reproduce the issue.
 
 ```text
@@ -18,24 +18,18 @@ List the exact steps needed to reproduce the issue.
 3. 
 ```
 
-## Expected Behavior
+## Expected Behavior (Required)
 Describe what you expected to happen.
 
-## Actual Behavior
+## Actual Behavior (Required)
 Describe what actually happened.
 
-## Environment
-Include all relevant environment details:
-
-- Browser:
-- OS:
-- Node version:
-- Umi‑Time version or commit:
-- Any relevant input values:
+## Environment (Optional)
+Provide any relevant environment details, such as browser, operating system, runtime version, library version, or input values.
 
 ## Screenshots / Visuals (Optional)
 If applicable, include screenshots or GIFs.
 
-## Additional Context
+## Additional Context (Optional)
 Add any other context that might help diagnose the issue.
 
