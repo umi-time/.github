@@ -1,10 +1,16 @@
 ---
 name: "Spec Proposal"
-about: "Propose a change or addition to the Umi‑Time specification"
+about: "Propose a change to the Umi‑Time standard (spec repository only)"
 labels: ["spec"]
 ---
 
 # Specification Proposal
+
+**Specification proposals belong in the
+https://github.com/umi-time/spec/issues.**
+
+If you are viewing this template in another repository,
+please open your proposal there instead.
 
 ## Summary
 Provide a concise description of the proposed change to the Umi‑Time specification.
